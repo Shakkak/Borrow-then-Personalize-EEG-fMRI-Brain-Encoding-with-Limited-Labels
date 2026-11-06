@@ -14,6 +14,8 @@ reliability. No model had been scored on NSD's and NOD's people before their tes
 
 ## Start here
 
+- **Read the walkthrough:** [Borrow, then personalize](https://shakkak.github.io/projects/posts/eeg-fmri-borrow-personalize/),
+  a short illustrated story of the project in plain language, with interactive figures and real EEG examples.
 - **Run the tests:** install CPU torch (`pip install torch --index-url https://download.pytorch.org/whl/cpu`), then
   `pip install -e ".[test]" && python -m pytest -q`.
 - **Redraw the paper's figures and tables** from the result files in `results/`: see

@@ -72,7 +72,10 @@ No raw datasets are included; `results/` holds only small result tables and summ
 its own terms:
 
 - THINGS-EEG1: [OpenNeuro ds003825](https://openneuro.org/datasets/ds003825)
-- THINGS-EEG2: [OSF 3jk45](https://osf.io/3jk45/)
+- THINGS-EEG2: [OSF 3jk45](https://osf.io/3jk45/). A float32 copy of the preprocessed release (5.6 GB, half the
+  size, otherwise unchanged) is on Hugging Face:
+  [shakkak13/things-eeg2-preprocessed](https://huggingface.co/datasets/shakkak13/things-eeg2-preprocessed). The
+  package's reader accepts its file names as they are.
 - Alljoined-1.6M: [Hugging Face](https://huggingface.co/datasets/Alljoined/Alljoined-1.6M) (gated, non-commercial)
 - NSD: [naturalscenesdataset.org](https://naturalscenesdataset.org/) (data use agreement), used here through the
   [Algonauts 2023 challenge](http://algonauts.csail.mit.edu/challenge.html) release. After you accept the terms, the

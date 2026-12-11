@@ -1,5 +1,7 @@
 # Borrow, then personalize
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23627580.svg)](https://doi.org/10.5281/zenodo.23627580)
+
 Code, prespecified protocols and result tables for the paper *Borrow, then personalize: calibrating visual EEG and
 fMRI encoding models with limited labels* (Shakib Hosseinzadeh, 2026).
 
@@ -88,7 +90,9 @@ Collection of the NSD dataset was supported by NSF IIS-1822683 and NSF IIS-18229
 
 ## Citation
 
-See `CITATION.cff`. Please also cite the datasets you use.
+See `CITATION.cff`. The code is archived on Zenodo: [10.5281/zenodo.23627580](https://doi.org/10.5281/zenodo.23627580)
+(all versions; v1.0.0 is [10.5281/zenodo.25093894](https://doi.org/10.5281/zenodo.25093894)). Please also cite the
+datasets you use.
 
 ## Licence
 

@@ -7,6 +7,7 @@ authors:
     given-names: Shakib
     email: M.Shakib.HZ@gmail.com
 version: 1.0.0
+doi: 10.5281/zenodo.23627580
 license: MIT
 repository-code: "https://github.com/Shakkak/Borrow-then-Personalize-EEG-fMRI-Brain-Encoding-with-Limited-Labels"
 keywords:
